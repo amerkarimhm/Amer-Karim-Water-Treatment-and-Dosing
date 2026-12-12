@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-water-treatment-and-dosing",
+  "version": "1.0.0",
+  "description": "Water treatment in Arabic: the chlorine dose for a volume, the filtration rate over a bed, the settling time in a tank, and the clean water needed to dilute a reading down to a limit",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["chemistry", "water treatment", "chlorination", "filtration", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
